@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Truck volume needed",
+    "unit": "m\u00b3",
+    "fields": [
+      {
+        "label": "Rooms",
+        "default": 3.0
+      },
+      {
+        "label": "m\u00b3 per room",
+        "default": 6.0
+      },
+      {
+        "label": "Extra furniture (m\u00b3)",
+        "default": 2.0
+      }
+    ],
+    "expr": "a*b+c"
+  },
+  {
+    "name": "Boxes needed",
+    "unit": "boxes",
+    "fields": [
+      {
+        "label": "Rooms",
+        "default": 3.0
+      },
+      {
+        "label": "Boxes per room",
+        "default": 12.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Packing tape rolls",
+    "unit": "rolls",
+    "fields": [
+      {
+        "label": "Boxes",
+        "default": 36.0
+      },
+      {
+        "label": "Boxes per roll",
+        "default": 12.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Moving quote",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 20.0
+      },
+      {
+        "label": "Price per m\u00b3 (\u20ac)",
+        "default": 55.0
+      },
+      {
+        "label": "Distance fee (\u20ac)",
+        "default": 180.0
+      }
+    ],
+    "expr": "a*b+c"
+  },
+  {
+    "name": "Packing days",
+    "unit": "days",
+    "fields": [
+      {
+        "label": "Boxes",
+        "default": 36.0
+      },
+      {
+        "label": "Boxes packed/day",
+        "default": 10.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Deposit plus first rent",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Rent (\u20ac/month)",
+        "default": 950.0
+      },
+      {
+        "label": "Deposit months",
+        "default": 1.0
+      }
+    ],
+    "expr": "a*(b+1)"
+  },
+  {
+    "name": "Overlap rent cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Rent (\u20ac/month)",
+        "default": 950.0
+      },
+      {
+        "label": "Overlap days",
+        "default": 12.0
+      }
+    ],
+    "expr": "a/30*b"
+  },
+  {
+    "name": "Label stickers",
+    "unit": "sheets",
+    "fields": [
+      {
+        "label": "Boxes",
+        "default": 36.0
+      },
+      {
+        "label": "Stickers per sheet",
+        "default": 12.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Furniture weight",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 20.0
+      },
+      {
+        "label": "kg per m\u00b3",
+        "default": 90.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Elevator trips",
+    "unit": "trips",
+    "fields": [
+      {
+        "label": "Boxes",
+        "default": 36.0
+      },
+      {
+        "label": "Boxes per trip",
+        "default": 6.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Cleaning deposit risk",
+    "unit": "\u20ac at risk",
+    "fields": [
+      {
+        "label": "Deposit (\u20ac)",
+        "default": 950.0
+      },
+      {
+        "label": "Risk share (%)",
+        "default": 25.0
+      }
+    ],
+    "expr": "a*b/100"
+  },
+  {
+    "name": "Address changes",
+    "unit": "tasks left",
+    "fields": [
+      {
+        "label": "Total tasks",
+        "default": 24.0
+      },
+      {
+        "label": "Done",
+        "default": 9.0
+      }
+    ],
+    "expr": "a-b"
+  }
+]
